@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cardona's Home Improvement · Painting, drywall, flooring &amp; carpentry in Chantilly, VA</title>
+<meta name="description" content="Cardona's Home Improvement LLC in Chantilly, VA: painting, drywall, flooring, carpentry and deep cleaning. One crew for the whole to-do list. Free quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8f6;--card:#fff;--ink:#1d2733;--slate:#1d2733;--slate2:#2b3a4a;--acc:#3b7a59;--acc-d:#2f6448;--acc-l:#9ad0b0;--tint:#e8f1eb;--line:rgba(29,39,51,.12);--muted:#5a6672;
+  --sans:'Plus Jakarta Sans',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px;position:relative}
+h1,h2,h3{line-height:1.08;letter-spacing:-.03em;font-weight:800}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.demobar{background:var(--slate);color:#c9d3de;font-size:12.5px;text-align:center;padding:7px 12px}
+.demobar b{color:#fff;font-weight:600}
+.nav{position:sticky;top:0;z-index:30;background:rgba(247,248,246,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.brand svg{width:32px;height:32px}
+.nav ul{display:flex;gap:30px;list-style:none}
+.nav ul a{text-decoration:none;font-size:15px;font-weight:600;color:var(--muted);transition:color .2s}
+.nav ul a:hover{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;font-family:var(--sans);font-weight:700;font-size:16px;padding:15px 26px;border-radius:999px;text-decoration:none;border:0;transition:transform .25s var(--ease),background .25s,box-shadow .25s;box-shadow:0 8px 22px -8px rgba(59,122,89,.6)}
+.btn:hover{background:var(--acc-d);transform:translateY(-2px)}
+.btn.alt{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.btn.alt:hover{background:rgba(255,255,255,.26)}
+.nav .btn{padding:10px 20px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:min(86vh,780px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--slate)}
+.hero .bg{position:absolute;inset:-4% 0;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:settle 1.8s var(--ease) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,26,35,.82) 0%,rgba(18,26,35,.55) 45%,rgba(18,26,35,.08) 80%),linear-gradient(0deg,rgba(18,26,35,.6) 0%,transparent 45%)}
+.hero .wrap{z-index:2;width:100%;padding-top:110px;padding-bottom:56px}
+.hero .eyebrow{color:var(--acc-l)}
+.hero h1{font-size:clamp(42px,6.6vw,88px);max-width:12ch;margin-bottom:22px}
+.hero h1 em{font-style:normal;color:var(--acc-l)}
+.hero .lede{font-size:clamp(17px,1.7vw,20px);max-width:500px;color:#e3e9ef;margin-bottom:30px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:44px}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.fact{font-size:14px;font-weight:600;padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.28)}
+.fact b{color:var(--acc-l)}
+
+/* stats */
+.stats{background:var(--slate);color:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(5,1fr)}
+.stat{padding:44px 20px 40px;border-left:1px solid rgba(255,255,255,.14)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .n{font-size:clamp(40px,5vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1;color:#fff}
+.stat .l{font-size:14px;font-weight:500;color:#a9b6c4;margin-top:10px;max-width:18ch}
+
+section.s{padding:110px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:48px}
+.sec-head h2{font-size:clamp(34px,4.8vw,60px);max-width:14ch}
+.sec-head p{color:var(--muted);max-width:340px;font-size:17px}
+
+/* services */
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.tile{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 28px;min-height:260px;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.tile:nth-child(4){grid-column:2 / span 2}
+.tile:nth-child(5){grid-column:4 / span 2}
+.tile:hover{transform:translateY(-6px);box-shadow:0 22px 40px -22px rgba(29,39,51,.35);border-color:rgba(59,122,89,.5)}
+.tile .ico{width:60px;height:60px;border-radius:16px;background:var(--tint);display:grid;place-items:center;margin-bottom:22px;transition:background .3s}
+.tile:hover .ico{background:var(--acc)}
+.tile .ico svg{width:30px;height:30px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.tile:hover .ico svg{stroke:#fff}
+.tile h3{font-size:26px;margin-bottom:8px}
+.tile p{color:var(--muted);font-size:16px}
+.tile .q{margin-top:auto;padding-top:20px;font-size:13.5px;font-weight:700;color:var(--acc)}
+
+/* crew */
+.crew{background:var(--tint)}
+.crew-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.crew h2{font-size:clamp(34px,4.8vw,60px);margin-bottom:20px}
+.crew h2 em{font-style:normal;color:var(--acc)}
+.crew p.sub{color:var(--muted);font-size:18px;max-width:44ch;margin-bottom:28px}
+.crew .photo{border-radius:24px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 30px 50px -30px rgba(29,39,51,.5)}
+.crew .photo img{width:100%;height:100%;object-fit:cover}
+.paper{background:#fff;border-radius:24px;padding:30px 32px;box-shadow:0 30px 50px -30px rgba(29,39,51,.35);margin-bottom:26px}
+.paper .hd{display:flex;justify-content:space-between;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.check{list-style:none}
+.check li{display:flex;align-items:center;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:clamp(19px,2.2vw,24px);font-weight:700;letter-spacing:-.02em}
+.check li:last-child{border-bottom:0}
+.box{width:30px;height:30px;border-radius:50%;background:var(--acc);flex:none;display:grid;place-items:center;transform:scale(1)}
+.box svg{width:16px;height:16px}
+.box path{stroke:#fff;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.js .check li .box{transform:scale(0);transition:transform .45s var(--ease);transition-delay:calc(var(--i)*140ms + 250ms)}
+.js .paper.in .check li .box{transform:scale(1)}
+
+/* info */
+.info{padding:110px 0}
+.info-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:54px;align-items:stretch}
+.info h2{font-size:clamp(32px,4.4vw,54px);margin-bottom:24px}
+.table{background:#fff;border:1px solid var(--line);border-radius:20px;margin-bottom:14px;overflow:hidden}
+.table .r{display:flex;justify-content:space-between;padding:15px 22px;border-bottom:1px solid var(--line);font-size:17px;gap:14px}
+.table .r:last-child{border-bottom:0}
+.table .r span:first-child{font-size:14px;font-weight:600;color:var(--muted)}
+.table .r b{text-align:right;font-weight:700}
+.note{font-size:13px;color:var(--muted);margin-bottom:26px}
+.sublabel{font-size:14px;font-weight:700;margin-bottom:10px}
+.pays{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.pays span{padding:8px 16px;border-radius:99px;font-weight:600;font-size:14.5px;background:var(--tint);color:var(--slate2)}
+.map{border-radius:24px;min-height:420px;background:#dfe5e1;position:relative;overflow:hidden;box-shadow:0 30px 50px -30px rgba(29,39,51,.45)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+.final{background:var(--slate);color:#fff;text-align:center;padding:100px 0;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(59,122,89,.45),transparent 65%);left:50%;top:50%;transform:translate(-50%,-50%)}
+.final .wrap{position:relative}
+.final h2{font-size:clamp(36px,6vw,76px);max-width:14ch;margin:0 auto 20px}
+.final p{font-size:18px;margin-bottom:32px;color:#c9d3de}
+footer{background:#141c25;color:#9aa8b6;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer b{color:#fff}
+.sticky{display:none}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+.rv.in{opacity:1;transform:none}
+
+#intro{position:fixed;inset:0;z-index:9999;background:var(--bg);display:grid;place-items:center;cursor:pointer;transition:opacity .45s ease}
+#intro span{font-weight:800;font-size:clamp(26px,4.5vw,44px);letter-spacing:-.03em;color:var(--slate)}
+#intro.go{opacity:0;pointer-events:none}
+#intro.gone{display:none}
+
+@media (max-width:900px){
+  .nav ul{display:none}
+  .hero{min-height:0}
+  .hero::after{background:linear-gradient(0deg,rgba(18,26,35,.88) 0%,rgba(18,26,35,.55) 60%,rgba(18,26,35,.3) 100%)}
+  .hero .wrap{padding-top:150px;padding-bottom:36px}.hero h1{font-size:clamp(40px,11vw,56px)}.hero-actions{margin-bottom:28px}
+  .crew-grid,.info-grid{grid-template-columns:1fr;gap:44px}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(odd){border-left:0;padding-left:0}
+  .stat:last-child{grid-column:span 2;border-left:0;padding-left:0}
+  .stat{padding:30px 18px}
+  .tiles{grid-template-columns:1fr 1fr}
+  .tile,.tile:nth-child(4),.tile:nth-child(5){grid-column:auto}
+  .tile:nth-child(5){grid-column:span 2}
+  section.s,.info{padding:80px 0}
+}
+@media (max-width:600px){
+  body{padding-bottom:84px}
+  .nav .btn{display:none}
+  .tiles{grid-template-columns:1fr}
+  .tile:nth-child(5){grid-column:auto}
+  .tile{min-height:0}
+  .hero-actions .btn{flex:1;justify-content:center}
+  .paper{padding:22px}
+  .table .r{flex-direction:column;gap:2px}.table .r b{text-align:left}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(247,248,246,.96);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+  .sticky .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  #intro{display:none!important}
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .js .check li .box{transform:scale(1)}
+  .hero .bg img{transform:none}
+}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><span>Cardona's Home Improvement</span></div>
+
+<div class="demobar">Demo website · a preview made for <b>Cardona's Home Improvement</b> by Siteloft</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 40 40" fill="none" stroke="#1d2733" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 20 20 7l14 13"/><path d="M10 18v16h20V18"/><path d="M17 34V24h6v10" stroke="#3b7a59"/></svg>
+      Cardona's
+    </a>
+    <ul><li><a href="#services">Services</a></li><li><a href="#crew">The crew</a></li><li><a href="#visit">Hours &amp; area</a></li></ul>
+    <a class="btn" href="https://www.thumbtack.com/va/chantilly/handyman/cardonaslf/service/483711436346736641" target="_blank" rel="noopener">Get a free quote</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="bg" id="herobg"><img src="img/hero.jpg" alt="A bright, freshly renovated living room"></div>
+  <div class="wrap">
+    <span class="eyebrow rv">Chantilly, VA · Serving Loudoun</span>
+    <h1 class="rv" style="--i:1">Fix it once. <em>Fix it right.</em></h1>
+    <p class="lede rv" style="--i:2">Painting, drywall, flooring, carpentry and deep cleaning from one crew. 8 years serving Chantilly and Loudoun.</p>
+    <div class="hero-actions rv" style="--i:3"><a class="btn" href="https://www.thumbtack.com/va/chantilly/handyman/cardonaslf/service/483711436346736641" target="_blank" rel="noopener">Get a free quote <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn alt" href="#services">See services</a></div>
+    <div class="facts rv" style="--i:4">
+      <span class="fact"><b>4.8</b> / 105 Thumbtack reviews</span>
+      <span class="fact">Top Pro 2024-25</span>
+      <span class="fact">Team of 3</span>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat-row">
+      <div class="stat rv" style="--i:0"><div class="n"><span data-count="4.8" data-dec="1">4.8</span></div><div class="l">Rating on Thumbtack</div></div>
+      <div class="stat rv" style="--i:1"><div class="n"><span data-count="105">105</span></div><div class="l">Thumbtack reviews</div></div>
+      <div class="stat rv" style="--i:2"><div class="n"><span data-count="162">162</span></div><div class="l">Times hired on Thumbtack</div></div>
+      <div class="stat rv" style="--i:3"><div class="n"><span data-count="8">8</span></div><div class="l">Years in business</div></div>
+      <div class="stat rv" style="--i:4"><div class="n"><span data-count="3">3</span></div><div class="l">People on the team</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Services</span><h2>What we do.</h2></div>
+      <p class="rv" style="--i:1">One crew for the whole to-do list.</p>
+    </div>
+    <div class="tiles">
+      <article class="tile rv" style="--i:0"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h12a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H4z"/><path d="M18 7.5h2v5h-8v3"/><rect x="10" y="15.5" width="4" height="6" rx="1"/></svg></span><h3>Painting</h3><p>Interior and exterior.</p><div class="q">Free quote</div></article>
+      <article class="tile rv" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 12h16M12 3v9M8 16h3M14 7h3"/></svg></span><h3>Drywall</h3><p>Patches to full rooms.</p><div class="q">Free quote</div></article>
+      <article class="tile rv" style="--i:2"><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 8h18v5H3zM3 13h18v5H3z"/><path d="M9 8v5M15 13v5"/></svg></span><h3>Flooring</h3><p>Install and repair.</p><div class="q">Free quote</div></article>
+      <article class="tile rv" style="--i:0"><span class="ico"><svg viewBox="0 0 24 24"><path d="M14 4l6 6-3 3-6-6z"/><path d="M12 8L3 17l4 4 9-9"/></svg></span><h3>Carpentry</h3><p>Framing, shelves, bed frames.</p><div class="q">Free quote</div></article>
+      <article class="tile rv" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg></span><h3>Deep Cleaning</h3><p>Move-in, move-out, top to bottom.</p><div class="q">Free quote</div></article>
+    </div>
+  </div>
+</section>
+
+<section class="s crew" id="crew">
+  <div class="wrap crew-grid">
+    <div>
+      <span class="eyebrow rv">The whole list</span>
+      <h2 class="rv" style="--i:1">One crew for the whole <em>to-do list.</em></h2>
+      <p class="sub rv" style="--i:2">Stop juggling five contractors. A team of 3 handles the paint, the patch, the floor, the shelf and the clean-up.</p>
+      <a class="btn rv" style="--i:3" href="https://www.thumbtack.com/va/chantilly/handyman/cardonaslf/service/483711436346736641" target="_blank" rel="noopener">Get a free quote</a>
+    </div>
+    <div>
+      <div class="paper rv" id="paper" style="--i:2">
+        <div class="hd"><span>To-do list</span><span>Cardona's crew</span></div>
+        <ul class="check"><li style="--i:0"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span>Painting</span></li><li style="--i:1"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span>Drywall</span></li><li style="--i:2"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span>Flooring</span></li><li style="--i:3"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span>Carpentry</span></li><li style="--i:4"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span><span>Deep cleaning</span></li></ul>
+      </div>
+      <div class="photo rv" style="--i:3"><img src="img/work.jpg" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="info" id="visit">
+  <div class="wrap info-grid">
+    <div>
+      <span class="eyebrow rv">Hours &amp; area</span>
+      <h2 class="rv" style="--i:1">Find us in Chantilly.</h2>
+      <div class="table rv" style="--i:2">
+        <div class="r"><span>Address</span><b>Chantilly, VA</b></div>
+        <div class="r"><span>Sunday</span><b>8am - 6pm</b></div>
+        <div class="r"><span>Monday</span><b>8am - 5pm</b></div>
+        <div class="r"><span>Quotes</span><b>Free</b></div>
+      </div>
+      <p class="note rv" style="--i:2">Hours as shown on their Thumbtack listing.</p>
+      <p class="sublabel rv" style="--i:3">Pay how you like</p>
+      <div class="pays rv" style="--i:3"><span>Cash</span><span>Check</span><span>PayPal</span><span>Cash App</span><span>Venmo</span><span>Zelle</span></div>
+      <a class="btn rv" style="--i:4" href="https://www.thumbtack.com/va/chantilly/handyman/cardonaslf/service/483711436346736641" target="_blank" rel="noopener">Get a free quote</a>
+    </div>
+    <div class="map rv" style="--i:2"><iframe title="Map of Chantilly, VA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Chantilly%2C%20VA&output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">Got a list? Let's measure it up.</h2>
+    <p class="rv" style="--i:1">Free quotes. Top Pro on Thumbtack 2024-25.</p>
+    <a class="btn rv" style="--i:2" href="https://www.thumbtack.com/va/chantilly/handyman/cardonaslf/service/483711436346736641" target="_blank" rel="noopener">Get a free quote</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Cardona's Home Improvement LLC</b> · Chantilly, VA</span>
+    <span>Site by Siteloft</span>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn" href="https://www.thumbtack.com/va/chantilly/handyman/cardonaslf/service/483711436346736641" target="_blank" rel="noopener">Get a free quote</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var intro = document.getElementById('intro');
+  var started = false;
+  function finishIntro(){
+    document.body.classList.add('ready');
+    document.body.style.overflow='';
+    if(intro){ intro.classList.add('gone'); }
+  }
+  function runIntro(){
+    if(started) return; started = true;
+    if(reduce || !intro){ finishIntro(); return; }
+    intro.classList.add('go');
+    setTimeout(finishIntro, 480);
+  }
+  function startReveals(){
+    var els = document.querySelectorAll('.rv');
+    if(reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.12, rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  function countUp(){
+    var nodes = document.querySelectorAll('[data-count]');
+    function run(el){
+      var to = parseFloat(el.dataset.count), dec = +(el.dataset.dec||0);
+      var t0 = performance.now(), d = 900;
+      (function f(t){
+        var p = Math.min(1,(t-t0)/d), e = 1-Math.pow(1-p,3);
+        el.textContent = (to*e).toFixed(dec);
+        if(p<1) requestAnimationFrame(f);
+      })(t0);
+    }
+    if(reduce || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ run(e.target); io.unobserve(e.target);} });
+    },{threshold:.6});
+    nodes.forEach(function(n){ n.textContent = (0).toFixed(+(n.dataset.dec||0)); io.observe(n); });
+  }
+  document.documentElement.classList.add('js');
+  try{
+    startReveals(); countUp();
+    if(!reduce && intro){
+      document.body.style.overflow='hidden';
+      intro.addEventListener('click', runIntro);
+      setTimeout(runIntro, 450);
+    } else { finishIntro(); }
+  }catch(err){ finishIntro(); }
+  setTimeout(finishIntro, 3200);
+
+  try{
+    var hb=document.getElementById('herobg');
+    if(!reduce&&hb){window.addEventListener('scroll',function(){var y=window.scrollY;if(y<1000)hb.style.transform='translateY('+(y*.12)+'px)';},{passive:true});}
+  }catch(e){}
+  try{
+    if(!reduce && window.Lenis){
+      var lenis = new Lenis({lerp:0.075, wheelMultiplier:0.9, smoothWheel:true});
+      function raf(t){ lenis.raf(t); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+      document.querySelectorAll('a[href^="#"]').forEach(function(a){
+        a.addEventListener('click', function(e){
+          var id = a.getAttribute('href'); if(id.length<2) return;
+          var t = document.querySelector(id); if(!t) return;
+          e.preventDefault(); lenis.scrollTo(t,{offset:-70});
+        });
+      });
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

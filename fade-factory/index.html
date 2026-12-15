@@ -196,7 +196,7 @@ const BIZ = {
   </div>
   <div class="card-stack reveal">
     <div class="hcard">
-      <div class="open">Open today</div>
+      <div class="open" id="open">Open today</div>
       <h3>Hours</h3>
       <div id="hcard"></div>
     </div>
@@ -207,14 +207,14 @@ const BIZ = {
 <section class="band paper" id="services"><div class="wrap split">
   <div class="sticky reveal">
     <div class="eyebrow">Services</div>
-    <h2>Simple prices.<br>No surprises.</h2>
-    <p class="lede">Every cut ends with a hot towel and a style. Walk in or book ahead.</p>
+    <h2 id="svcTitle">Simple prices.<br>No surprises.</h2>
+    <p class="lede" id="svcLede">Every cut ends with a hot towel and a style. Walk in or book ahead.</p>
   </div>
   <div class="menu" id="svc"></div>
 </div></section>
 
 <section class="band deep" id="reviews"><div class="wrap">
-  <div class="reveal"><div class="eyebrow">Reviews</div><h2>People keep coming back.</h2></div>
+  <div class="reveal"><div class="eyebrow">Reviews</div><h2 id="revTitle">People keep coming back.</h2></div>
   <div class="rgrid" id="rev"></div>
 </div></section>
 
@@ -250,9 +250,18 @@ $("call").textContent = $("call2").textContent = "Call " + BIZ.phone;
 $("badges").innerHTML = BIZ.badges.map(b => `<span>✓ ${b}</span>`).join("");
 $("hcard").innerHTML = BIZ.hours.map(([d, h]) => `<div class="row"><span>${d}</span><b>${h}</b></div>`).join("");
 $("rnum").textContent = BIZ.rating; $("rcount").textContent = BIZ.reviewCount + " reviews";
+// Optional text per business; sections hide when there is nothing real to show
+if (BIZ.servicesTitle) $("svcTitle").innerHTML = BIZ.servicesTitle;
+if (BIZ.servicesLede) $("svcLede").textContent = BIZ.servicesLede;
+if (BIZ.reviewsTitle) $("revTitle").textContent = BIZ.reviewsTitle;
+if (BIZ.ctaWord) document.querySelectorAll("#book, #cb2, #navbook").forEach(a => a.textContent = a.id === "book" ? BIZ.ctaWord + " →" : BIZ.ctaWord);
+if (!BIZ.rating) document.querySelector(".rating").remove();
+if (!BIZ.phone) { ["call", "call2"].forEach(id => $(id).remove()); $("cb1").textContent = "Directions"; $("cb1").href = "https://maps.google.com/?q=" + encodeURIComponent(BIZ.name + " " + BIZ.address); }
+if (!BIZ.reviews || !BIZ.reviews.length) { $("reviews").remove(); document.querySelector('a[href="#reviews"]').remove(); }
+if (!BIZ.hours || !BIZ.hours.length) { $("open").remove(); }
 $("svc").innerHTML = BIZ.services.map(([n, p, d]) =>
   `<div class="item reveal"><h3>${n}</h3><span class="price">${p}</span><p>${d}</p></div>`).join("");
-$("rev").innerHTML = BIZ.reviews.map(([t, who]) =>
+if ($("rev")) $("rev").innerHTML = (BIZ.reviews || []).map(([t, who]) =>
   `<div class="review reveal"><div class="stars">★★★★★</div><p>"${t}"</p><small>${who}</small></div>`).join("");
 $("addr").textContent = BIZ.address;
 $("hours").innerHTML = BIZ.hours.map(([d, h]) => `<div><span>${d}</span><b>${h}</b></div>`).join("");

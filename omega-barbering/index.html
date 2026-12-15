@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omega Barbering and Grooming · Aldie, VA</title>
+<meta name="description" content="Appointment-only barbering in Aldie and Stone Ridge, VA. Fades, beard work and facials. 5.0 from 82 Booksy reviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f2ea;--bg2:#ece6d9;--sage:#8c9c7d;--sage-d:#586a50;--sage-l:#dfe5d3;--ink:#16180f;--mut:#5f6355;--line:rgba(22,24,15,.14);--ease:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;color:var(--sage-d)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.demo{background:var(--ink);color:#e9e5d8;font-size:12px;text-align:center;padding:8px 12px;letter-spacing:.02em}
+.demo b{color:var(--sage-l);font-weight:600}
+/* nav */
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:22px;height:26px;border:1.5px solid var(--ink);border-radius:99px 99px 2px 2px;display:block}
+nav ul{display:flex;gap:34px;list-style:none;font-size:14px}
+nav ul a{text-decoration:none;color:var(--mut);transition:color .3s}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:14px;padding:15px 28px;border-radius:99px;transition:background .35s,transform .35s var(--ease),box-shadow .35s}
+.btn:hover{background:var(--sage-d)}
+.btn .ar{transition:transform .35s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+nav .btn{padding:11px 22px}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center;padding-top:clamp(24px,5vh,60px);padding-bottom:clamp(60px,10vh,110px)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-d);font-weight:600;display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.eyebrow:before{content:"";width:34px;height:1.5px;background:var(--sage-d)}
+h1{font-weight:300;font-size:clamp(46px,7vw,100px);line-height:.98;letter-spacing:-.035em}
+h1 .serif{font-size:1.08em;letter-spacing:-.01em}
+.lede{margin:28px 0 36px;max-width:440px;color:var(--mut);font-size:clamp(16px,1.3vw,18px)}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.rate{margin-top:40px;display:flex;align-items:center;gap:14px;font-size:14px;color:var(--mut)}
+.rate strong{font-size:30px;font-weight:300;color:var(--ink);letter-spacing:-.02em}
+.stars{color:var(--sage-d);letter-spacing:3px;font-size:14px}
+.archwrap{position:relative;justify-self:center;width:min(100%,460px)}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--sage-l);position:relative}
+.arch img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+.archwrap:before{content:"";position:absolute;inset:-14px;border:1.5px solid var(--sage);border-radius:999px 999px 34px 34px;opacity:.55}
+.callout{position:absolute;left:-34px;bottom:44px;background:var(--bg);border-radius:18px;padding:16px 20px;box-shadow:0 24px 50px -24px rgba(22,24,15,.35);max-width:230px;font-size:13px;line-height:1.45}
+.callout b{display:block;font-size:15px;margin-bottom:3px}
+.callout .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sage-d);margin-right:8px}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(88,106,80,0)}0%{box-shadow:0 0 0 0 rgba(88,106,80,.5)}}
+/* sections */
+section{padding:clamp(64px,10vw,130px) 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,64px)}
+h2{font-weight:300;font-size:clamp(34px,4.6vw,64px);line-height:1.04;letter-spacing:-.03em}
+.sh p{max-width:340px;color:var(--mut)}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:20px;padding:26px 6px;border-bottom:1px solid var(--line);transition:padding .45s var(--ease),background .45s}
+.row:hover{padding-left:22px;background:linear-gradient(90deg,var(--sage-l),transparent)}
+.row .n{font-size:12px;color:var(--sage-d);letter-spacing:.14em;font-weight:600}
+.row h3{font-weight:400;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.02em;line-height:1.15}
+.row p{color:var(--mut);font-size:14px;margin-top:2px}
+.row .p{font-family:'Instrument Serif',serif;font-size:clamp(28px,3.4vw,44px);color:var(--sage-d)}
+/* diff */
+.diff{background:var(--sage-d);color:#f1efe4}
+.diff .serif{color:#cfdcbf}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.dimg{border-radius:200px 200px 20px 20px;overflow:hidden;aspect-ratio:4/5;background:#6c7f62;position:relative}
+.dimg img{width:100%;height:100%;object-fit:cover}
+.cards{display:grid;gap:14px;margin-top:34px}
+.card{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:22px 24px;border:1px solid rgba(241,239,228,.25);border-radius:20px;transition:background .4s,transform .4s var(--ease)}
+.card:hover{background:rgba(255,255,255,.08);transform:translateX(6px)}
+.card .ic{width:44px;height:44px;border-radius:50%;background:#f1efe4;color:var(--sage-d);display:grid;place-items:center;font-family:'Instrument Serif',serif;font-size:22px}
+.card h3{font-size:18px;font-weight:600;margin-bottom:2px}
+.card p{font-size:14px;opacity:.85}
+.strip{margin-top:clamp(50px,7vw,90px);position:relative;border-radius:24px;overflow:hidden;aspect-ratio:21/8;background:#6c7f62}
+.strip img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;will-change:transform}
+/* visit */
+.vgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px)}
+.hours{margin:30px 0}
+.hours div{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+.hours span:last-child{font-family:'Instrument Serif',serif;font-style:italic;font-size:22px;color:var(--sage-d)}
+.addr{color:var(--mut);margin-bottom:26px}
+.map{border-radius:200px 200px 24px 24px;overflow:hidden;min-height:440px;background:var(--sage-l)}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.55) contrast(.95) sepia(.12)}
+footer{border-top:1px solid var(--line);padding:38px 0 100px;font-size:13px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sticky{display:none}
+/* reveal */
+.rv{opacity:0;transform:translateY(12px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--i,0)*60ms)}
+.rv.in{opacity:1;transform:none}
+/* intro */
+#intro{position:fixed;inset:0;z-index:9999;background:var(--bg);display:grid;place-items:center;cursor:pointer;transition:opacity .35s ease,visibility .35s}
+#intro.out{opacity:0;visibility:hidden}
+#intro .ia{width:min(46vw,250px);aspect-ratio:3/4;border-radius:999px 999px 20px 20px;background:var(--sage) center/cover;clip-path:inset(100% 0 0 0);animation:rise .6s 0s var(--ease) forwards;display:grid;align-items:end;justify-items:center;padding-bottom:20px;position:relative}
+#intro .ia span{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#fff;opacity:0;animation:fi .3s .3s forwards;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+@keyframes rise{to{clip-path:inset(0 0 0 0)}}
+@keyframes fi{to{opacity:1}}
+body.loading .hero .rv{opacity:0}
+.noscript-fix{}
+@media(max-width:900px){
+ nav ul{display:none}
+ .hero,.dgrid,.vgrid{grid-template-columns:1fr}
+ .archwrap{order:-1;width:min(86%,380px)}
+ .callout{left:-8px;bottom:26px}
+ .row{grid-template-columns:34px 1fr auto;gap:12px}
+ .strip{aspect-ratio:4/3}
+ .map{min-height:340px}.map iframe{min-height:340px}
+ .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,242,234,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+ .sticky .btn{flex:1;justify-content:center;padding:14px 10px}
+ nav .btn{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important}
+ .rv{opacity:1;transform:none}
+ #intro{display:none}
+}
+</style>
+</head>
+<body class="loading">
+<div id="intro" aria-hidden="true"><div class="ia" id="introArch"><span>Omega</span></div></div>
+<div class="demo">Demo website · a preview made for <b>Omega Barbering and Grooming</b> by <b>Siteloft</b></div>
+<header class="wrap">
+ <nav>
+  <a class="logo" href="#top"><i></i>Omega</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#different">The difference</a></li><li><a href="#visit">Hours &amp; location</a></li></ul>
+  <a class="btn" href="https://booksy.com/en-us/639316_omega-barbering-and-grooming_barber-shop_123389_stone-ridge" target="_blank" rel="noopener">Book <span class="ar">→</span></a>
+ </nav>
+</header>
+<main id="top">
+<div class="wrap hero">
+ <div>
+  <div class="eyebrow rv" style="--i:0">Barbering &amp; grooming · Aldie, VA</div>
+  <h1 class="rv" style="--i:1">Clean cuts,<br>by <span class="serif">appointment.</span></h1>
+  <p class="lede rv" style="--i:2">Fades, beard work and facials in Stone Ridge, booked in seconds. One client at a time, so your chair is always ready.</p>
+  <div class="cta rv" style="--i:3">
+   <a class="btn" href="https://booksy.com/en-us/639316_omega-barbering-and-grooming_barber-shop_123389_stone-ridge" target="_blank" rel="noopener">Book your appointment <span class="ar">→</span></a>
+   <a class="btn ghost" href="https://maps.google.com/?q=Omega%20Barbering%20and%20Grooming%20Aldie%2C%20VA%2020105" target="_blank" rel="noopener">Directions</a>
+  </div>
+  <div class="rate rv" style="--i:4"><strong>5.0</strong><div><div class="stars">★★★★★</div>from 82 Booksy reviews</div></div>
+ </div>
+ <div class="archwrap rv" style="--i:2">
+  <div class="arch"><img id="heroImg" src="img/hero.jpg" alt="Barber chair and grooming station (placeholder image)" onerror="this.style.display='none'"></div>
+  <div class="callout"><b><span class="dot"></span>Appointment only</b>No waiting room. No walk-ins. Your time is yours.</div>
+ </div>
+</div>
+
+<section id="services" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh"><h2 class="rv">Simple prices.<br><span class="serif">No surprises.</span></h2><p class="rv" style="--i:1">Every appointment is one-on-one. Pick a service when you book.</p></div>
+  <div class="list">
+   <div class="row rv"><span class="n">01</span><div><h3>Adult Cut</h3><p>Classic or fade, finished clean</p></div><span class="p">$35</span></div>
+   <div class="row rv"><span class="n">02</span><div><h3>Cut + Beard</h3><p>The full package</p></div><span class="p">$45</span></div>
+   <div class="row rv"><span class="n">03</span><div><h3>Beard Trim</h3><p>Shape-up and line-up</p></div><span class="p">$25</span></div>
+   <div class="row rv"><span class="n">04</span><div><h3>Kids Cut</h3><p>For the little ones</p></div><span class="p">$30</span></div>
+   <div class="row rv"><span class="n">05</span><div><h3>Military Cut</h3><p>Thank you for serving</p></div><span class="p">$35</span></div>
+   <div class="row rv"><span class="n">06</span><div><h3>Facial Add-on</h3><p>Add to any service</p></div><span class="p">$30+</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="different" class="diff">
+ <div class="wrap">
+  <div class="dgrid">
+   <div>
+    <h2 class="rv">Made for people who <span class="serif">value their time.</span></h2>
+    <div class="cards">
+     <div class="card rv" style="--i:1"><div class="ic">i</div><div><h3>By appointment</h3><p>Book a time that works and walk straight to the chair. No waiting room.</p></div></div>
+     <div class="card rv" style="--i:2"><div class="ic">ii</div><div><h3>Military pricing</h3><p>A dedicated Military Cut, because those who serve deserve a thank you.</p></div></div>
+     <div class="card rv" style="--i:3"><div class="ic">iii</div><div><h3>Loyalty program</h3><p>Come back often and be rewarded for it. Ask when you book.</p></div></div>
+    </div>
+   </div>
+   <div class="dimg rv" style="--i:2"><img src="img/detail.jpg" alt="Grooming detail (placeholder image)" onerror="this.style.display='none'"></div>
+  </div>
+  <div class="strip rv"><img data-par="0.05" src="img/tools.jpg" alt="Barber tools (placeholder image)" onerror="this.style.display='none'"></div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap vgrid">
+  <div>
+   <h2 class="rv">Find <span class="serif">your chair.</span></h2>
+   <div class="hours rv" style="--i:1"><div><span>Appointments</span><span>Book online</span></div><div><span>Walk-ins</span><span>Not available</span></div></div>
+   <p class="addr rv" style="--i:2">Aldie, VA 20105<br>Serving Aldie and Stone Ridge</p>
+   <div class="cta rv" style="--i:3">
+    <a class="btn" href="https://booksy.com/en-us/639316_omega-barbering-and-grooming_barber-shop_123389_stone-ridge" target="_blank" rel="noopener">Book now <span class="ar">→</span></a>
+    <a class="btn ghost" href="https://maps.google.com/?q=Omega%20Barbering%20and%20Grooming%20Aldie%2C%20VA%2020105" target="_blank" rel="noopener">Directions</a>
+   </div>
+  </div>
+  <div class="map rv" style="--i:1"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=Aldie%2C%20VA%2020105&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© Omega Barbering and Grooming · Aldie, VA</span><span>Site by <b>Siteloft</b></span></div></footer>
+<div class="sticky"><a class="btn" href="https://booksy.com/en-us/639316_omega-barbering-and-grooming_barber-shop_123389_stone-ridge" target="_blank" rel="noopener">Book</a><a class="btn ghost" href="https://maps.google.com/?q=Omega%20Barbering%20and%20Grooming%20Aldie%2C%20VA%2020105" target="_blank" rel="noopener">Directions</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var intro=document.getElementById('intro'),done=false;
+ function finish(){if(done)return;done=true;document.body.classList.remove('loading');if(intro){intro.classList.add('out');setTimeout(function(){intro&&intro.remove()},500)}}
+ setTimeout(finish,2000);
+ try{
+  if(reduce){finish();document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}
+  else{
+   var im=new Image();im.onload=function(){var a=document.getElementById('introArch');if(a)a.style.backgroundImage='url(img/hero.jpg)'};im.src='img/hero.jpg';
+   intro.addEventListener('click',finish);
+   setTimeout(finish,900);
+  }
+ }catch(e){finish()}
+ try{
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+ }catch(e){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})}
+ var par=[].slice.call(document.querySelectorAll('[data-par]'));
+ function doPar(){if(reduce)return;par.forEach(function(el){var r=el.parentElement.getBoundingClientRect(),vh=innerHeight;if(r.bottom<0||r.top>vh)return;var p=(r.top+r.height/2-vh/2)/vh;el.style.transform='translate3d(0,'+(-p*parseFloat(el.dataset.par)*350)+'px,0)'})}
+ try{
+  if(!reduce&&window.Lenis){
+   var lenis=new Lenis({lerp:0.075,wheelMultiplier:0.9,smoothWheel:true});
+   lenis.on('scroll',doPar);
+   (function raf(t){lenis.raf(t);requestAnimationFrame(raf)})(performance.now());
+   document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(ev){var t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();lenis.scrollTo(t,{offset:-10})}})});
+  }else addEventListener('scroll',doPar,{passive:true});
+ }catch(e){addEventListener('scroll',doPar,{passive:true})}
+ doPar();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steven's Landscaping · Land clearing &amp; yard cleanup in Loudoun County, VA</title>
+<meta name="description" content="Steven's Landscaping in Aldie, VA: land clearing, tree and brush removal, yard cleanup and lawn care across Loudoun County. Free quotes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#0f2d1d; --forest2:#17402a; --moss:#2b6a3f; --lime:#c6e24a; --gold:#f2b632;
+  --cream:#f6f2e4; --ink:#12241a; --muted:#5a6b5f;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'Instrument Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--body);background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.02;letter-spacing:-.02em}
+
+.demobar{background:#0a1d12;color:#cfe3d4;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+.demobar b{color:var(--lime);font-weight:600}
+
+.nav{position:absolute;top:33px;left:0;right:0;z-index:20}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{font-family:var(--display);font-weight:800;font-size:22px;color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:30px;border-radius:50% 50% 50% 8px;background:var(--lime);display:inline-block;transform:rotate(-12deg)}
+.nav ul{display:flex;gap:30px;list-style:none}
+.nav ul a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+.nav ul a:hover{opacity:1;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:var(--forest);font-family:var(--display);font-weight:800;font-size:16px;padding:15px 26px;border-radius:999px;text-decoration:none;transition:transform .3s var(--ease),background .3s,box-shadow .3s;box-shadow:0 8px 24px -8px rgba(198,226,74,.6)}
+.btn:hover{transform:translateY(-3px);background:var(--gold)}
+.btn:hover svg{transform:translateX(4px)}
+.btn svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+
+.btn.ghost{background:transparent;color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:#fff;color:var(--forest);border-color:#fff}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+.hero{position:relative;min-height:min(100vh,860px);min-height:min(100svh,860px);color:#fff;display:flex;align-items:flex-end;padding:150px 0 170px;background:var(--forest)}
+.hero-clip{position:absolute;inset:0;overflow:hidden}
+.hero-img{position:absolute;left:0;top:0;width:100%;height:115%;object-fit:cover;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(95deg,rgba(8,30,18,.88) 0%,rgba(8,30,18,.55) 50%,rgba(8,30,18,.15) 100%),linear-gradient(0deg,rgba(8,30,18,.5),transparent 40%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--lime)}
+.hero h1{font-size:clamp(46px,8.4vw,116px);font-weight:800;margin:18px 0 22px;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--lime);display:inline-block;position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.09em;background:var(--gold);border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform 1s .9s var(--ease)}
+body.ready .hero h1 em::after{transform:scaleX(1)}
+
+.hero p.lede{font-size:clamp(17px,1.7vw,21px);max-width:520px;opacity:.92;margin-bottom:32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-size:13.5px;font-weight:500;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22)}
+.chip b{color:var(--gold)}
+.curve{position:absolute;left:0;right:0;bottom:-1px;z-index:3;line-height:0}
+.curve svg{width:100%;height:clamp(60px,9vw,140px);display:block}
+
+.stats{padding:30px 0 80px}
+.stat-row{display:grid;grid-template-columns:repeat(5,1fr)}
+.stat{padding:8px 20px;border-left:2px solid rgba(15,45,29,.14)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .n{font-family:var(--display);font-weight:800;font-size:clamp(44px,6vw,84px);line-height:1;color:var(--forest);letter-spacing:-.03em}
+.stat .l{font-size:14px;color:var(--muted);margin-top:8px;max-width:16ch}
+
+section{position:relative}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(36px,5.4vw,70px);font-weight:800;max-width:14ch}
+.sec-head p{max-width:380px;color:var(--muted);font-size:17px}
+.kicker{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--moss);margin-bottom:12px;display:block}
+
+.services{padding:40px 0 110px}
+.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.card{position:relative;border-radius:28px;overflow:hidden;min-height:380px;color:#fff;display:flex;align-items:flex-end;background:var(--forest);isolation:isolate}
+.card:nth-child(1){grid-column:span 7}
+.card:nth-child(2){grid-column:span 5}
+.card:nth-child(3){grid-column:span 5}
+.card:nth-child(4){grid-column:span 7}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(8,30,18,.92) 0%,rgba(8,30,18,.35) 55%,rgba(8,30,18,.05))}
+
+.card:hover img{transform:scale(1.07)}
+.card .in2{padding:30px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.card .num{position:absolute;top:22px;left:26px;font-family:var(--display);font-weight:800;font-size:15px;background:var(--lime);color:var(--forest);width:38px;height:38px;border-radius:50%;display:grid;place-items:center}
+.card h3{font-size:clamp(26px,3vw,38px);font-weight:800;margin-bottom:6px}
+.card p{opacity:.88;font-size:16px;max-width:30ch}
+.tag{white-space:nowrap;font-weight:600;font-size:13px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3)}
+
+.how{background:var(--forest);color:#fff;padding:120px 0 130px;border-radius:48px 48px 0 0;overflow:hidden}
+.how .sec-head p{color:#b9cdbf}
+.how .kicker{color:var(--lime)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;position:relative}
+.steps::before{content:"";position:absolute;top:78px;left:8%;right:8%;border-top:2px dashed rgba(198,226,74,.35)}
+.step{position:relative;background:var(--forest2);border-radius:26px;padding:34px 30px 36px;border:1px solid rgba(255,255,255,.07)}
+.step .big{width:88px;height:88px;border-radius:50%;background:var(--lime);color:var(--forest);font-family:var(--display);font-weight:800;font-size:40px;display:grid;place-items:center;margin-bottom:26px;position:relative;box-shadow:0 0 0 10px var(--forest2)}
+.step:nth-child(2) .big{background:var(--gold)}
+.step:nth-child(3) .big{background:#fff}
+.step h3{font-size:28px;font-weight:800;margin-bottom:10px}
+.step p{color:#b9cdbf}
+
+.trust{padding:110px 0}
+.trust-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.trust-photo{border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:4/5;background:var(--forest)}
+.trust-photo img{width:100%;height:100%;object-fit:cover}
+.trust h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;margin-bottom:20px}
+.trust p{color:var(--muted);font-size:18px;margin-bottom:26px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.pill{background:#fff;border:1.5px solid rgba(15,45,29,.14);padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px;display:flex;gap:8px;align-items:center}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--moss)}
+.trust p.pay{font-size:16px;color:var(--ink);margin:0}
+.pay b{font-family:var(--display)}
+
+.area{padding:0 0 110px}
+.area-box{background:var(--lime);border-radius:36px;padding:48px;display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:stretch}
+.area h2{font-size:clamp(34px,4.6vw,60px);font-weight:800;color:var(--forest);margin-bottom:16px}
+.area p{color:#24401a;font-size:18px;margin-bottom:22px;max-width:36ch}
+.area .btn{background:var(--forest);color:#fff;box-shadow:none}
+.area .btn:hover{background:var(--moss)}
+.map{border-radius:24px;overflow:hidden;min-height:340px;background:#dfe9b0}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:saturate(.85)}
+.addr{font-weight:600;color:var(--forest);margin-bottom:22px;display:flex;gap:8px;align-items:center}
+
+.final{background:var(--forest);color:#fff;text-align:center;padding:120px 0 130px;border-radius:48px 48px 0 0;overflow:hidden}
+.final h2{font-size:clamp(42px,8vw,112px);font-weight:800;max-width:12ch;margin:0 auto 26px}
+.final h2 em{font-style:normal;color:var(--lime)}
+.final p{color:#b9cdbf;font-size:18px;margin-bottom:34px}
+footer{background:#0a1d12;color:#9bb3a2;padding:34px 0 30px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+footer b{color:#fff}
+
+.sticky{display:none}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*110ms)}
+.rv.in{opacity:1;transform:none}
+
+#intro{position:fixed;inset:0;z-index:9999;display:flex;cursor:pointer}
+#intro .s{flex:1;background:var(--forest);transition:transform .8s cubic-bezier(.7,0,.2,1);transition-delay:calc(var(--k)*.1s)}
+#intro .s:nth-child(even){background:var(--forest2)}
+#intro.go .s{transform:translateY(-101%)}
+#intro.go .s:nth-child(even){transform:translateY(101%)}
+#intro .mark{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:2;transition:opacity .35s}
+#intro .mark span{font-family:var(--display);font-weight:800;color:var(--lime);font-size:clamp(30px,6vw,64px);letter-spacing:-.02em;animation:pop .6s var(--ease) both}
+#intro.go .mark{opacity:0}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+#intro.gone{display:none}
+
+@media (max-width:900px){
+  .nav ul{display:none}
+  .stat-row{grid-template-columns:repeat(2,1fr);row-gap:28px}
+  .stat:nth-child(odd){border-left:0;padding-left:0}
+  .stat:last-child{grid-column:span 2}
+  .cards{grid-template-columns:1fr}
+  .card:nth-child(n){grid-column:auto;min-height:320px}
+  .steps{grid-template-columns:1fr}
+  .steps::before{display:none}
+  .trust-grid,.area-box{grid-template-columns:1fr}
+  .trust-photo{aspect-ratio:16/11;border-radius:28px}
+  .area-box{padding:30px 22px}
+}
+@media (max-width:600px){
+  body{padding-bottom:78px}
+  .nav .btn{display:none}
+  .hero{padding:130px 0 120px}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(10,29,18,.94);backdrop-filter:blur(10px)}
+  .sticky .btn{width:100%;justify-content:center}
+  .card:hover img{transform:scale(1.07)}
+.card .in2{flex-direction:column;align-items:flex-start}
+  .how,.final{border-radius:32px 32px 0 0}
+}
+@media (prefers-reduced-motion:reduce){
+  #intro{display:none!important}
+  *{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .hero h1 em::after{transform:scaleX(1)}
+}
+</style>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true">
+  <div class="s" style="--k:0"></div><div class="s" style="--k:1"></div><div class="s" style="--k:2"></div><div class="s" style="--k:3"></div><div class="s" style="--k:4"></div><div class="s" style="--k:5"></div>
+  <div class="mark"><span>Steven's Landscaping</span></div>
+</div>
+
+<div class="demobar">Demo website · a preview made for <b>Steven's Landscaping</b> by Siteloft</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><i></i>Steven's</a>
+    <ul><li><a href="#services">Services</a></li><li><a href="#how">How it works</a></li><li><a href="#area">Service area</a></li></ul>
+    <a class="btn" href="https://www.thumbtack.com/va/aldie/lawn-care/stevens-landscaping/service/492544497516486657" target="_blank" rel="noopener">Get a free quote</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-clip"><img class="hero-img" src="img/hero.jpg" alt="" id="heroimg"></div>
+  <div class="wrap">
+    <span class="eyebrow rv" style="--i:0">Aldie, VA · Serving Loudoun County</span>
+    <h1 class="rv" style="--i:1">Your yard, <em>handled.</em></h1>
+    <p class="lede rv" style="--i:2">Land clearing, tree and brush removal, and full yard cleanups. We cut it, clear it and haul it away.</p>
+    <div class="hero-actions rv" style="--i:3">
+      <a class="btn" href="https://www.thumbtack.com/va/aldie/lawn-care/stevens-landscaping/service/492544497516486657" target="_blank" rel="noopener">Get a free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="#services">See what we do</a>
+    </div>
+    <div class="chips rv" style="--i:4">
+      <span class="chip"><b>4.9</b> · 71 Thumbtack reviews</span>
+      <span class="chip">Thumbtack <b>Top Pro</b> 2023-2025</span>
+      <span class="chip">Team of 5</span>
+    </div>
+  </div>
+  <div class="curve"><svg viewBox="0 0 1440 140" preserveAspectRatio="none"><path fill="#f6f2e4" d="M0 140V70C240 -10 520 20 760 60s520 50 680-20V140Z"/></svg></div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat-row">
+      <div class="stat rv" style="--i:0"><div class="n"><span data-count="4.9" data-dec="1">4.9</span></div><div class="l">Rating on Thumbtack</div></div>
+      <div class="stat rv" style="--i:1"><div class="n"><span data-count="71">71</span></div><div class="l">Thumbtack reviews</div></div>
+      <div class="stat rv" style="--i:2"><div class="n"><span data-count="127">127</span></div><div class="l">Times hired on Thumbtack</div></div>
+      <div class="stat rv" style="--i:3"><div class="n"><span data-count="6">6</span></div><div class="l">Years in business</div></div>
+      <div class="stat rv" style="--i:4"><div class="n"><span data-count="5">5</span></div><div class="l">People on the team</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="kicker">Services</span><h2>What we do.</h2></div>
+      <p class="rv" style="--i:1">From overgrown lots to weekly upkeep. We haul everything away.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv" style="--i:0"><img src="img/work.jpg" alt="" loading="lazy" style="object-position:30% 50%"><span class="num">01</span><div class="in2"><div><h3>Land Clearing</h3><p>Overgrown lots cleared to the dirt.</p></div><span class="tag">Free quote</span></div></article>
+      <article class="card rv" style="--i:1"><img src="img/detail.jpg" alt="" loading="lazy"><span class="num">02</span><div class="in2"><div><h3>Tree &amp; Brush Removal</h3><p>Cut, chipped and hauled off.</p></div><span class="tag">Free quote</span></div></article>
+      <article class="card rv" style="--i:0"><img src="img/hero.jpg" alt="" loading="lazy" style="object-position:75% 50%"><span class="num">03</span><div class="in2"><div><h3>Yard Cleanup</h3><p>Leaves, debris and beds.</p></div><span class="tag">Free quote</span></div></article>
+      <article class="card rv" style="--i:1"><img src="img/work.jpg" alt="" loading="lazy" style="object-position:80% 60%"><span class="num">04</span><div class="in2"><div><h3>Lawn Care</h3><p>Mowing and edging.</p></div><span class="tag">Free quote</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="kicker">How it works</span><h2>Three steps. Done.</h2></div>
+      <p class="rv" style="--i:1">No guesswork. You ask, we look, we get it cleared.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv" style="--i:0"><div class="big">1</div><h3>Request a free quote</h3><p>Send the details through Thumbtack. It takes a couple of minutes and costs nothing.</p></div>
+      <div class="step rv" style="--i:1"><div class="big">2</div><h3>We walk the property</h3><p>We look at the job in person, so the quote matches what is actually out there.</p></div>
+      <div class="step rv" style="--i:2"><div class="big">3</div><h3>We clear and haul it away</h3><p>The crew gets to work, and everything leaves with us.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div class="trust-photo rv"><img src="img/detail.jpg" alt="" loading="lazy" style="object-position:60% 50%"></div>
+    <div>
+      <span class="kicker rv">Why Loudoun calls Steven's</span>
+      <h2 class="rv" style="--i:1">Six years of clearing it right.</h2>
+      <p class="rv" style="--i:2">A team of five, a Thumbtack Top Pro three years running, and 127 hires on the platform. Rated 4.9 across 71 reviews.</p>
+      <div class="pills rv" style="--i:3"><span class="pill"><i></i>Top Pro 2023-2025</span><span class="pill"><i></i>Team of 5</span><span class="pill"><i></i>6 years in business</span></div>
+      <p class="pay rv" style="--i:4"><b>Pay how you like:</b> cash, check, card or Zelle.</p>
+    </div>
+  </div>
+</section>
+
+<section class="area" id="area">
+  <div class="wrap">
+    <div class="area-box">
+      <div>
+        <span class="kicker rv" style="color:#24401a">Service area</span>
+        <h2 class="rv" style="--i:1">All across Loudoun County.</h2>
+        <p class="rv" style="--i:2">Based in Aldie and working throughout Loudoun County. Tell us where the job is and we will take it from there.</p>
+        <div class="addr rv" style="--i:3"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s7-6.3 7-12a7 7 0 10-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Aldie, VA 20105</div>
+        <a class="btn rv" style="--i:4" href="https://www.thumbtack.com/va/aldie/lawn-care/stevens-landscaping/service/492544497516486657" target="_blank" rel="noopener">Get a free quote</a>
+      </div>
+      <div class="map rv" style="--i:2"><iframe title="Map of Aldie, VA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Aldie%2C%20VA%2020105&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">Ready to <em>reclaim</em> the yard?</h2>
+    <p class="rv" style="--i:1">Free quotes. Cash, check, card or Zelle.</p>
+    <a class="btn rv" style="--i:2" href="https://www.thumbtack.com/va/aldie/lawn-care/stevens-landscaping/service/492544497516486657" target="_blank" rel="noopener">Get a free quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Steven's Landscaping</b> · Aldie, VA 20105 · Serving Loudoun County</span>
+    <span>Site by Siteloft</span>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn" href="https://www.thumbtack.com/va/aldie/lawn-care/stevens-landscaping/service/492544497516486657" target="_blank" rel="noopener">Get a free quote</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var intro = document.getElementById('intro');
+  var started = false;
+  function finishIntro(){
+    document.body.classList.add('ready');
+    document.body.style.overflow='';
+    if(intro){ intro.classList.add('gone'); }
+  }
+  function startReveals(){
+    var els = document.querySelectorAll('.rv');
+    if(reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in')}); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.12, rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+  }
+  function countUp(){
+    var nodes = document.querySelectorAll('[data-count]');
+    function run(el){
+      var to = parseFloat(el.dataset.count), dec = +(el.dataset.dec||0);
+      var t0 = performance.now(), d = 1500;
+      (function f(t){
+        var p = Math.min(1,(t-t0)/d), e = 1-Math.pow(1-p,3);
+        el.textContent = (to*e).toFixed(dec);
+        if(p<1) requestAnimationFrame(f);
+      })(t0);
+    }
+    if(reduce || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ run(e.target); io.unobserve(e.target);} });
+    },{threshold:.6});
+    nodes.forEach(function(n){ n.textContent = (0).toFixed(+(n.dataset.dec||0)); io.observe(n); });
+  }
+  function runIntro(){
+    if(started) return; started = true;
+    if(reduce || !intro){ finishIntro(); return; }
+    intro.classList.add('go');
+    setTimeout(finishIntro, 1500);
+  }
+  try{
+    startReveals(); countUp();
+    if(!reduce && intro){
+      document.body.style.overflow='hidden';
+      intro.addEventListener('click', runIntro);
+      setTimeout(runIntro, 900);
+    } else { finishIntro(); }
+  }catch(err){ finishIntro(); }
+  setTimeout(finishIntro, 3200);
+
+  try{
+    if(!reduce && window.Lenis){
+      var lenis = new Lenis({lerp:0.075, wheelMultiplier:0.9, smoothWheel:true});
+      function raf(t){ lenis.raf(t); requestAnimationFrame(raf); }
+      requestAnimationFrame(raf);
+      document.querySelectorAll('a[href^="#"]').forEach(function(a){
+        a.addEventListener('click', function(e){
+          var id = a.getAttribute('href'); if(id.length<2) return;
+          var t = document.querySelector(id); if(!t) return;
+          e.preventDefault(); lenis.scrollTo(t,{offset:-10});
+        });
+      });
+    }
+  }catch(e){}
+
+  try{
+    var hi = document.getElementById('heroimg');
+    if(hi && !reduce){
+      window.addEventListener('scroll', function(){
+        var y = window.scrollY; if(y>1200) return;
+        hi.style.transform = 'translate3d(0,'+(y*0.12)+'px,0)';
+      },{passive:true});
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

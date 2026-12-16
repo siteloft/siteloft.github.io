@@ -1,0 +1,618 @@
+[
+ {
+  "id": "bakery-01",
+  "type": "bakery",
+  "kind": "hero",
+  "desc": "two white buttercream cakes with fresh flowers on cake stands, plain wall, soft daylight",
+  "file": "bank/bakery/bakery-01.jpg"
+ },
+ {
+  "id": "bakery-02",
+  "type": "bakery",
+  "kind": "hero",
+  "desc": "chocolate drip birthday cake with berries on wooden board, warm light",
+  "file": "bank/bakery/bakery-02.jpg"
+ },
+ {
+  "id": "bakery-03",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "tray of frosted cupcakes with piped swirls, bright daylight, closeup",
+  "file": "bank/bakery/bakery-03.jpg"
+ },
+ {
+  "id": "bakery-04",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "decorated sugar cookies with royal icing, flat lay on white table",
+  "file": "bank/bakery/bakery-04.jpg"
+ },
+ {
+  "id": "bakery-05",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "glazed donuts with pastel icing and sprinkles on white plate, pink background",
+  "file": "bank/bakery/bakery-05.jpg"
+ },
+ {
+  "id": "bakery-06",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "slice of layered vanilla cake with berries on plate, side view",
+  "file": "bank/bakery/bakery-06.jpg"
+ },
+ {
+  "id": "bakery-07",
+  "type": "bakery",
+  "kind": "place",
+  "desc": "home baking counter with mixer, flour and piping bags, morning light",
+  "file": "bank/bakery/bakery-07.jpg"
+ },
+ {
+  "id": "bakery-08",
+  "type": "bakery",
+  "kind": "hero",
+  "desc": "pastel pink cake with gold leaf on marble table, minimal",
+  "file": "bank/bakery/bakery-08.jpg"
+ },
+ {
+  "id": "bakery-09",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "macarons in pastel colors arranged in rows, overhead",
+  "file": "bank/bakery/bakery-09.jpg"
+ },
+ {
+  "id": "bakery-10",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "rustic semi naked cake with figs and greenery, natural light",
+  "file": "bank/bakery/bakery-10.jpg"
+ },
+ {
+  "id": "barber-01",
+  "type": "barber",
+  "kind": "hero",
+  "desc": "empty modern barbershop interior, row of black leather barber chairs, mirrors, warm pendant lights, wood floor",
+  "file": "bank/barber/barber-01.jpg"
+ },
+ {
+  "id": "barber-02",
+  "type": "barber",
+  "kind": "hero",
+  "desc": "vintage barbershop interior with chrome and red leather chairs, checkered floor, soft window light",
+  "file": "bank/barber/barber-02.jpg"
+ },
+ {
+  "id": "barber-03",
+  "type": "barber",
+  "kind": "detail",
+  "desc": "two shaving brushes on marble counter, dark background",
+  "file": "bank/barber/barber-03.jpg"
+ },
+ {
+  "id": "barber-04",
+  "type": "barber",
+  "kind": "detail",
+  "desc": "row of plain amber glass jars with black lids on wooden shelf, unlabeled, shallow depth of field",
+  "file": "bank/barber/barber-04.jpg"
+ },
+ {
+  "id": "barber-05",
+  "type": "barber",
+  "kind": "detail",
+  "desc": "two empty black leather barber chairs in dark brick room, warm lamp light",
+  "file": "bank/barber/barber-05.jpg"
+ },
+ {
+  "id": "barber-06",
+  "type": "barber",
+  "kind": "place",
+  "desc": "barbershop storefront window at dusk with striped barber pole glowing, empty sidewalk",
+  "file": "bank/barber/barber-06.jpg"
+ },
+ {
+  "id": "barber-07",
+  "type": "barber",
+  "kind": "detail",
+  "desc": "stack of rolled white towels on wooden counter, warm light, closeup",
+  "file": "bank/barber/barber-07.jpg"
+ },
+ {
+  "id": "barber-08",
+  "type": "barber",
+  "kind": "hero",
+  "desc": "bright minimal barbershop, white walls, green plants, row of dark green chairs, daylight",
+  "file": "bank/barber/barber-08.jpg"
+ },
+ {
+  "id": "barber-09",
+  "type": "barber",
+  "kind": "detail",
+  "desc": "brown leather chair seat and stitching detail, closeup, soft light",
+  "file": "bank/barber/barber-09.jpg"
+ },
+ {
+  "id": "barber-10",
+  "type": "barber",
+  "kind": "place",
+  "desc": "waiting bench and magazine table inside small neighborhood barbershop, afternoon light",
+  "file": "bank/barber/barber-10.jpg"
+ },
+ {
+  "id": "henna-01",
+  "type": "henna",
+  "kind": "detail",
+  "desc": "flat lay of henna cones, marigold flowers and brass bowls on deep red cloth, soft light",
+  "file": "bank/henna/henna-01.jpg"
+ },
+ {
+  "id": "henna-02",
+  "type": "henna",
+  "kind": "detail",
+  "desc": "intricate henna mandala pattern drawn on paper with henna cone, closeup",
+  "file": "bank/henna/henna-02.jpg"
+ },
+ {
+  "id": "henna-03",
+  "type": "henna",
+  "kind": "hero",
+  "desc": "festive setting with marigold garlands, diyas and rose petals on low table, warm evening light",
+  "file": "bank/henna/henna-03.jpg"
+ },
+ {
+  "id": "henna-04",
+  "type": "henna",
+  "kind": "detail",
+  "desc": "red roses and marigolds bordering cream silk fabric, overhead flat lay",
+  "file": "bank/henna/henna-04.jpg"
+ },
+ {
+  "id": "henna-05",
+  "type": "henna",
+  "kind": "detail",
+  "desc": "small bowls of henna paste, lemon and sugar, eucalyptus oil bottle, rustic table",
+  "file": "bank/henna/henna-05.jpg"
+ },
+ {
+  "id": "henna-06",
+  "type": "henna",
+  "kind": "place",
+  "desc": "decorated mehndi party seating with cushions and marigold strings, empty, warm light",
+  "file": "bank/henna/henna-06.jpg"
+ },
+ {
+  "id": "henna-07",
+  "type": "henna",
+  "kind": "detail",
+  "desc": "henna pattern stencil designs printed on paper with cones, flat lay",
+  "file": "bank/henna/henna-07.jpg"
+ },
+ {
+  "id": "henna-08",
+  "type": "henna",
+  "kind": "hero",
+  "desc": "jasmine flowers and marigolds with brass lamp on emerald velvet, moody",
+  "file": "bank/henna/henna-08.jpg"
+ },
+ {
+  "id": "home-improvement-01",
+  "type": "home-improvement",
+  "kind": "hero",
+  "desc": "renovated bright white kitchen with island and wooden stools, large window, daylight",
+  "file": "bank/home-improvement/home-improvement-01.jpg"
+ },
+ {
+  "id": "home-improvement-02",
+  "type": "home-improvement",
+  "kind": "detail",
+  "desc": "stack of fresh pine lumber boards in sunlit workshop, closeup",
+  "file": "bank/home-improvement/home-improvement-02.jpg"
+ },
+ {
+  "id": "home-improvement-03",
+  "type": "home-improvement",
+  "kind": "hero",
+  "desc": "newly painted living room with drop cloth and paint roller, bright",
+  "file": "bank/home-improvement/home-improvement-03.jpg"
+ },
+ {
+  "id": "home-improvement-04",
+  "type": "home-improvement",
+  "kind": "detail",
+  "desc": "new hardwood floor installation in progress, closeup",
+  "file": "bank/home-improvement/home-improvement-04.jpg"
+ },
+ {
+  "id": "home-improvement-05",
+  "type": "home-improvement",
+  "kind": "detail",
+  "desc": "fresh tile backsplash in kitchen with clean grout, closeup",
+  "file": "bank/home-improvement/home-improvement-05.jpg"
+ },
+ {
+  "id": "home-improvement-06",
+  "type": "home-improvement",
+  "kind": "place",
+  "desc": "new wooden deck behind suburban house, late afternoon",
+  "file": "bank/home-improvement/home-improvement-06.jpg"
+ },
+ {
+  "id": "home-improvement-07",
+  "type": "home-improvement",
+  "kind": "detail",
+  "desc": "empty room with freshly painted sage green walls, white trim and wood floor, daylight",
+  "file": "bank/home-improvement/home-improvement-07.jpg"
+ },
+ {
+  "id": "home-improvement-08",
+  "type": "home-improvement",
+  "kind": "detail",
+  "desc": "spotless bathroom with new vanity and mirror, daylight",
+  "file": "bank/home-improvement/home-improvement-08.jpg"
+ },
+ {
+  "id": "landscaping-01",
+  "type": "landscaping",
+  "kind": "hero",
+  "desc": "wide green suburban lawn with fresh mowing stripes, colonial house, blue sky",
+  "file": "bank/landscaping/landscaping-01.jpg"
+ },
+ {
+  "id": "landscaping-02",
+  "type": "landscaping",
+  "kind": "hero",
+  "desc": "new stone paver patio with fire pit in backyard, late afternoon sun",
+  "file": "bank/landscaping/landscaping-02.jpg"
+ },
+ {
+  "id": "landscaping-03",
+  "type": "landscaping",
+  "kind": "detail",
+  "desc": "fresh mulched garden bed with boxwoods and flowers beside lawn",
+  "file": "bank/landscaping/landscaping-03.jpg"
+ },
+ {
+  "id": "landscaping-04",
+  "type": "landscaping",
+  "kind": "detail",
+  "desc": "stacked stone retaining wall with steps and new sod",
+  "file": "bank/landscaping/landscaping-04.jpg"
+ },
+ {
+  "id": "landscaping-05",
+  "type": "landscaping",
+  "kind": "place",
+  "desc": "landscaping tools, wheelbarrow and shovel on lawn, morning",
+  "file": "bank/landscaping/landscaping-05.jpg"
+ },
+ {
+  "id": "landscaping-06",
+  "type": "landscaping",
+  "kind": "hero",
+  "desc": "backyard with curved flower beds, ornamental grasses and young trees, golden hour",
+  "file": "bank/landscaping/landscaping-06.jpg"
+ },
+ {
+  "id": "landscaping-07",
+  "type": "landscaping",
+  "kind": "detail",
+  "desc": "freshly edged lawn along brick walkway, closeup",
+  "file": "bank/landscaping/landscaping-07.jpg"
+ },
+ {
+  "id": "landscaping-08",
+  "type": "landscaping",
+  "kind": "detail",
+  "desc": "pile of dark mulch and garden rake beside flower bed",
+  "file": "bank/landscaping/landscaping-08.jpg"
+ },
+ {
+  "id": "landscaping-09",
+  "type": "landscaping",
+  "kind": "place",
+  "desc": "front yard of suburban home with neat hedges and spring flowers",
+  "file": "bank/landscaping/landscaping-09.jpg"
+ },
+ {
+  "id": "landscaping-10",
+  "type": "landscaping",
+  "kind": "detail",
+  "desc": "power washed concrete driveway half clean half dirty, top view",
+  "file": "bank/landscaping/landscaping-10.jpg"
+ },
+ {
+  "id": "mechanic-01",
+  "type": "mechanic",
+  "kind": "hero",
+  "desc": "dark blue pickup truck on gravel road at sunset, rear view",
+  "file": "bank/mechanic/mechanic-01.jpg"
+ },
+ {
+  "id": "mechanic-02",
+  "type": "mechanic",
+  "kind": "detail",
+  "desc": "open red toolbox with wrenches and sockets, closeup",
+  "file": "bank/mechanic/mechanic-02.jpg"
+ },
+ {
+  "id": "mechanic-03",
+  "type": "mechanic",
+  "kind": "hero",
+  "desc": "clean home garage with tools and shelves on wall, daylight",
+  "file": "bank/mechanic/mechanic-03.jpg"
+ },
+ {
+  "id": "mechanic-04",
+  "type": "mechanic",
+  "kind": "detail",
+  "desc": "home driveway with closed garage doors, morning light",
+  "file": "bank/mechanic/mechanic-04.jpg"
+ },
+ {
+  "id": "mechanic-05",
+  "type": "mechanic",
+  "kind": "place",
+  "desc": "plain white cargo van parked on suburban street at dusk, side view",
+  "file": "bank/mechanic/mechanic-05.jpg"
+ },
+ {
+  "id": "mechanic-06",
+  "type": "mechanic",
+  "kind": "detail",
+  "desc": "black alloy wheel and tire with red brake caliper, closeup",
+  "file": "bank/mechanic/mechanic-06.jpg"
+ },
+ {
+  "id": "mechanic-07",
+  "type": "mechanic",
+  "kind": "detail",
+  "desc": "front wheel and alloy rim of a black car in driveway, side view closeup",
+  "file": "bank/mechanic/mechanic-07.jpg"
+ },
+ {
+  "id": "mechanic-08",
+  "type": "mechanic",
+  "kind": "detail",
+  "desc": "pegboard wall with hanging hand tools in tidy garage, daylight",
+  "file": "bank/mechanic/mechanic-08.jpg"
+ },
+ {
+  "id": "movers-01",
+  "type": "movers",
+  "kind": "hero",
+  "desc": "stack of moving boxes in bright empty living room, daylight",
+  "file": "bank/movers/movers-01.jpg"
+ },
+ {
+  "id": "movers-02",
+  "type": "movers",
+  "kind": "detail",
+  "desc": "sofa covered in clear plastic sheet in empty room, daylight",
+  "file": "bank/movers/movers-02.jpg"
+ },
+ {
+  "id": "movers-03",
+  "type": "movers",
+  "kind": "place",
+  "desc": "box truck with open back ramp in suburban driveway",
+  "file": "bank/movers/movers-03.jpg"
+ },
+ {
+  "id": "movers-04",
+  "type": "movers",
+  "kind": "detail",
+  "desc": "hand truck loaded with taped cardboard boxes, closeup",
+  "file": "bank/movers/movers-04.jpg"
+ },
+ {
+  "id": "movers-05",
+  "type": "movers",
+  "kind": "detail",
+  "desc": "closed cardboard moving boxes on wood floor",
+  "file": "bank/movers/movers-05.jpg"
+ },
+ {
+  "id": "movers-06",
+  "type": "movers",
+  "kind": "hero",
+  "desc": "bright home entryway with tall shelf of baskets and wood door",
+  "file": "bank/movers/movers-06.jpg"
+ },
+ {
+  "id": "nails-01",
+  "type": "nails",
+  "kind": "hero",
+  "desc": "clean modern nail salon interior, manicure tables with lamps, pastel walls, daylight",
+  "file": "bank/nails/nails-01.jpg"
+ },
+ {
+  "id": "nails-02",
+  "type": "nails",
+  "kind": "detail",
+  "desc": "colorful glass bottles on white salon shelves, soft focus",
+  "file": "bank/nails/nails-02.jpg"
+ },
+ {
+  "id": "nails-03",
+  "type": "nails",
+  "kind": "detail",
+  "desc": "stack of white towels with pink flowers and candle on marble counter, spa, soft light",
+  "file": "bank/nails/nails-03.jpg"
+ },
+ {
+  "id": "nails-04",
+  "type": "nails",
+  "kind": "detail",
+  "desc": "pink rose floating in white ceramic bowl of water, spa, closeup",
+  "file": "bank/nails/nails-04.jpg"
+ },
+ {
+  "id": "nails-05",
+  "type": "nails",
+  "kind": "place",
+  "desc": "pedicure spa chairs in bright salon, empty, clean",
+  "file": "bank/nails/nails-05.jpg"
+ },
+ {
+  "id": "nails-06",
+  "type": "nails",
+  "kind": "detail",
+  "desc": "nail art palette with tiny brushes and rhinestones on marble, macro",
+  "file": "bank/nails/nails-06.jpg"
+ },
+ {
+  "id": "nails-07",
+  "type": "nails",
+  "kind": "hero",
+  "desc": "nail studio with pink neon glow and velvet chairs, evening",
+  "file": "bank/nails/nails-07.jpg"
+ },
+ {
+  "id": "nails-08",
+  "type": "nails",
+  "kind": "detail",
+  "desc": "dusty rose velvet stool beside white manicure table with dried flowers, soft light",
+  "file": "bank/nails/nails-08.jpg"
+ },
+ {
+  "id": "pet-grooming-01",
+  "type": "pet-grooming",
+  "kind": "hero",
+  "desc": "fluffy groomed white dog standing on grooming table, clean studio, soft light",
+  "file": "bank/pet-grooming/pet-grooming-01.jpg"
+ },
+ {
+  "id": "pet-grooming-02",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "stack of folded grey towels by window, soft daylight",
+  "file": "bank/pet-grooming/pet-grooming-02.jpg"
+ },
+ {
+  "id": "pet-grooming-03",
+  "type": "pet-grooming",
+  "kind": "hero",
+  "desc": "happy golden retriever after bath wrapped in towel, bright light",
+  "file": "bank/pet-grooming/pet-grooming-03.jpg"
+ },
+ {
+  "id": "pet-grooming-04",
+  "type": "pet-grooming",
+  "kind": "place",
+  "desc": "clean mobile grooming van interior with tub and table",
+  "file": "bank/pet-grooming/pet-grooming-04.jpg"
+ },
+ {
+  "id": "pet-grooming-05",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "small fluffy dog with bow after grooming, closeup on face",
+  "file": "bank/pet-grooming/pet-grooming-05.jpg"
+ },
+ {
+  "id": "pet-grooming-06",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "small white dog wrapped in towel beside bathtub",
+  "file": "bank/pet-grooming/pet-grooming-06.jpg"
+ },
+ {
+  "id": "salon-01",
+  "type": "salon",
+  "kind": "hero",
+  "desc": "bright airy hair salon interior, styling chairs facing round mirrors, plants, daylight",
+  "file": "bank/salon/salon-01.jpg"
+ },
+ {
+  "id": "salon-02",
+  "type": "salon",
+  "kind": "hero",
+  "desc": "boutique hair salon with blush pink chairs, brass mirrors, terrazzo floor",
+  "file": "bank/salon/salon-02.jpg"
+ },
+ {
+  "id": "salon-03",
+  "type": "salon",
+  "kind": "detail",
+  "desc": "two black leather salon chairs in front of mirrors, plants, daylight",
+  "file": "bank/salon/salon-03.jpg"
+ },
+ {
+  "id": "salon-04",
+  "type": "salon",
+  "kind": "detail",
+  "desc": "row of hair care bottles on white shelf, minimal, soft daylight",
+  "file": "bank/salon/salon-04.jpg"
+ },
+ {
+  "id": "salon-05",
+  "type": "salon",
+  "kind": "detail",
+  "desc": "arched vanity mirror with warm bulbs above marble counter",
+  "file": "bank/salon/salon-05.jpg"
+ },
+ {
+  "id": "salon-06",
+  "type": "salon",
+  "kind": "place",
+  "desc": "row of white salon stools along dark wall in empty salon, soft lighting",
+  "file": "bank/salon/salon-06.jpg"
+ },
+ {
+  "id": "salon-07",
+  "type": "salon",
+  "kind": "detail",
+  "desc": "vase of dried pampas grass on salon counter beside round mirror, soft light",
+  "file": "bank/salon/salon-07.jpg"
+ },
+ {
+  "id": "salon-08",
+  "type": "salon",
+  "kind": "hero",
+  "desc": "cozy salon studio corner, single chair, arched mirror, dried flowers, golden hour",
+  "file": "bank/salon/salon-08.jpg"
+ },
+ {
+  "id": "tailoring-01",
+  "type": "tailoring",
+  "kind": "hero",
+  "desc": "elegant white lace wedding gown on dress form by tall window, soft daylight",
+  "file": "bank/tailoring/tailoring-01.jpg"
+ },
+ {
+  "id": "tailoring-02",
+  "type": "tailoring",
+  "kind": "detail",
+  "desc": "folded white lace fabric with pearl beads, macro closeup, soft light",
+  "file": "bank/tailoring/tailoring-02.jpg"
+ },
+ {
+  "id": "tailoring-03",
+  "type": "tailoring",
+  "kind": "detail",
+  "desc": "vintage black sewing machine on wooden table by window, daylight",
+  "file": "bank/tailoring/tailoring-03.jpg"
+ },
+ {
+  "id": "tailoring-04",
+  "type": "tailoring",
+  "kind": "detail",
+  "desc": "colorful spools of sewing thread in rows, closeup",
+  "file": "bank/tailoring/tailoring-04.jpg"
+ },
+ {
+  "id": "tailoring-05",
+  "type": "tailoring",
+  "kind": "place",
+  "desc": "boutique fitting room with mirror and velvet curtain",
+  "file": "bank/tailoring/tailoring-05.jpg"
+ },
+ {
+  "id": "tailoring-06",
+  "type": "tailoring",
+  "kind": "detail",
+  "desc": "row of formal dresses on rack in boutique, soft light",
+  "file": "bank/tailoring/tailoring-06.jpg"
+ }
+]

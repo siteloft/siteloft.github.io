@@ -29,7 +29,7 @@ def page(slug, name, brand, title, fonts, css, body, links, cta, place, intro=No
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fonts}&display=swap"><style>{BASE}
 {css}</style></head><body>
 <div id="intro"><span>{intro or brand}</span></div>
-<div class="demo">Demo website · a preview made for <b>{name}</b> by Siteloft · photos are placeholders</div>
+<div class="demo">Demo website · a preview made for <b>{name}</b> by Siteloft · photos are placeholders · Like it? Email <a href="mailto:siteloft.web@gmail.com" style="color:inherit;text-decoration:underline">siteloft.web@gmail.com</a></div>
 <nav><a class="l" href="#top">{brand}</a><div>{''.join(f'<a href="{h}">{t}</a>' for t, h in links)}<a class="b" style="padding:11px 20px" href="{h1}"{ext(h1)}>{c1}</a></div></nav>
 {body}
 <iframe class="map" id="map" loading="lazy" title="Map" src="https://www.google.com/maps?q={quote(map_q or place)}&output=embed"></iframe>

@@ -518,6 +518,62 @@
   "file": "bank/pet-grooming/pet-grooming-06.jpg"
  },
  {
+  "id": "pet-grooming-07",
+  "type": "pet-grooming",
+  "kind": "hero",
+  "desc": "bright modern dog grooming salon interior, stainless steel grooming tub, grooming table, white tile, daylight",
+  "file": "bank/pet-grooming/pet-grooming-07.jpg"
+ },
+ {
+  "id": "pet-grooming-08",
+  "type": "pet-grooming",
+  "kind": "hero",
+  "desc": "cozy boutique pet grooming studio, soft blue walls, grooming table, folded dog towels on shelf, warm light",
+  "file": "bank/pet-grooming/pet-grooming-08.jpg"
+ },
+ {
+  "id": "pet-grooming-09",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "dog grooming slicker brush and metal comb on white towel, overhead flat lay",
+  "file": "bank/pet-grooming/pet-grooming-09.jpg"
+ },
+ {
+  "id": "pet-grooming-10",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "row of dog shampoo bottles on bathroom shelf, soft focus, pastel colors",
+  "file": "bank/pet-grooming/pet-grooming-10.jpg"
+ },
+ {
+  "id": "pet-grooming-11",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "fluffy clean towels and blow dryer on pet grooming station, closeup, warm light",
+  "file": "bank/pet-grooming/pet-grooming-11.jpg"
+ },
+ {
+  "id": "pet-grooming-12",
+  "type": "pet-grooming",
+  "kind": "place",
+  "desc": "white mobile dog grooming van parked on quiet suburban street, morning light",
+  "file": "bank/pet-grooming/pet-grooming-12.jpg"
+ },
+ {
+  "id": "pet-grooming-13",
+  "type": "pet-grooming",
+  "kind": "place",
+  "desc": "inside a mobile grooming van, compact grooming tub and table, tidy cabinets, soft light",
+  "file": "bank/pet-grooming/pet-grooming-13.jpg"
+ },
+ {
+  "id": "pet-grooming-14",
+  "type": "pet-grooming",
+  "kind": "detail",
+  "desc": "freshly groomed fluffy white poodle sitting on grooming table, bow on ear, soft studio light",
+  "file": "bank/pet-grooming/pet-grooming-14.jpg"
+ },
+ {
   "id": "salon-01",
   "type": "salon",
   "kind": "hero",

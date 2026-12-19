@@ -70,6 +70,62 @@
   "file": "bank/bakery/bakery-10.jpg"
  },
  {
+  "id": "bakery-11",
+  "type": "bakery",
+  "kind": "hero",
+  "desc": "two white tiered wedding cakes with pink roses on marble table, soft window light",
+  "file": "bank/bakery/bakery-11.jpg"
+ },
+ {
+  "id": "bakery-12",
+  "type": "bakery",
+  "kind": "hero",
+  "desc": "lemon layer cake with white frosting and lemon slices, one slice cut out, on wooden cake stand, daylight",
+  "file": "bank/bakery/bakery-12.jpg"
+ },
+ {
+  "id": "bakery-13",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "warm chocolate chip cookies stacked on cooling rack, closeup, soft light",
+  "file": "bank/bakery/bakery-13.jpg"
+ },
+ {
+  "id": "bakery-14",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "fudgy brownies cut in squares in parchment lined pan, overhead",
+  "file": "bank/bakery/bakery-14.jpg"
+ },
+ {
+  "id": "bakery-15",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "strawberry shortcake cupcakes with fresh strawberries on white plate, closeup, daylight",
+  "file": "bank/bakery/bakery-15.jpg"
+ },
+ {
+  "id": "bakery-16",
+  "type": "bakery",
+  "kind": "detail",
+  "desc": "golden cinnamon rolls with white icing in baking pan, closeup, warm light",
+  "file": "bank/bakery/bakery-16.jpg"
+ },
+ {
+  "id": "bakery-17",
+  "type": "bakery",
+  "kind": "hero",
+  "desc": "red velvet cake with cream cheese frosting, raspberries on top, one slice cut out, on white plate, light grey background",
+  "file": "bank/bakery/bakery-17.jpg"
+ },
+ {
+  "id": "bakery-18",
+  "type": "bakery",
+  "kind": "place",
+  "desc": "bakery display shelves filled with cupcakes and pastries, empty, warm morning light",
+  "file": "bank/bakery/bakery-18.jpg"
+ },
+ {
   "id": "barber-01",
   "type": "barber",
   "kind": "hero",
